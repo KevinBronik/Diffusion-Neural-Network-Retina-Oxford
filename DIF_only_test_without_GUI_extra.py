@@ -1,6 +1,6 @@
 # --------------------------------------------------
 #
-#     Copyright (C) {2022-2023}
+#     Copyright (C) {2024-2026}{Kevin Bronik and Le Zhang}
 #     Oxford
 
 #     This program is free software: you can redistribute it and/or modify
@@ -18,7 +18,7 @@
 #
 #
 #
-#     {Variational Auto Encoder (VAE) Gaussian}
+#     {Diffusion Neural Network and Variational Auto Encoder (VAE) Gaussian}
 #     This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
 #     This is free software, and you are welcome to redistribute it
 #     under certain conditions; type `show c' for details.
